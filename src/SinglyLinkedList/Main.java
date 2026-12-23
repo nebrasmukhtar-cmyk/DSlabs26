@@ -12,6 +12,5 @@ public class Main {
         slist.removeLast();
         slist.removeFirst();
         slist.display();
-
     }
 }
