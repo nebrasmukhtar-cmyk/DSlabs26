@@ -9,10 +9,10 @@ public class Main {
         dlist.addLast(4);
         dlist.addLast(5);
         dlist.removeFirst();
-        dlist.removeLast(); //       2 1 4
-        System.out.println(dlist.getFirst());  //2
-        System.out.println(dlist.getLast()); //4
-        dlist.display(); // null<--header<-->2<->-->1<-->4<-->trailer-->null
+        dlist.removeLast();
+        System.out.println(dlist.getFirst());
+        System.out.println(dlist.getLast());
+        dlist.display();
 
 
     }
