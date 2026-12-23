@@ -4,8 +4,6 @@ public class Main {
     public static void main(String[] args) {
         SinglyLinkedList<String> slist=new SinglyLinkedList<String>();
         slist.addFirst("a");
-        //b
-        //d
         slist.addFirst("b");
         slist.addLast("c");
         slist.addLast("d");
