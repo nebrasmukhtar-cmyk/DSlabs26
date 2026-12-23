@@ -1,4 +1,4 @@
-package CirularLinkedList;
+package CircularLinkedList;
 
 import SinglyLinkedList.SinglyLinkedList;
 
